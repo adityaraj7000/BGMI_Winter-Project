@@ -21,6 +21,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 movementInput;
 
     public PlayerSide Side => side;
+    public Vector3 MovementInput => movementInput;
 
     public bool EnableLocalInput
     {
@@ -75,6 +76,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void ApplyMovement()
     {
+        // Network clients are kinematic: only the server simulates.
+        if (body.isKinematic) return;
+
         // Velocity (not MovePosition) so players are stopped by walls and by each other.
         body.linearVelocity = movementInput * moveSpeed;
 

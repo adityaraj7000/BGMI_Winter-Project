@@ -19,6 +19,15 @@ public class PlayerKick : MonoBehaviour
     private Rigidbody body;
     private float nextKickTime;
 
+    // When networking subscribes, a key press asks the server instead of kicking locally.
+    public event System.Action KickRequested;
+
+    public bool EnableLocalInput
+    {
+        get => enableLocalInput;
+        set => enableLocalInput = value;
+    }
+
     private void Awake()
     {
         body = GetComponent<Rigidbody>();
@@ -39,7 +48,8 @@ public class PlayerKick : MonoBehaviour
         Keyboard keyboard = Keyboard.current;
         if (keyboard != null && keyboard[kickKey].wasPressedThisFrame)
         {
-            TryKick();
+            if (KickRequested != null) KickRequested();
+            else TryKick();
         }
     }
 
