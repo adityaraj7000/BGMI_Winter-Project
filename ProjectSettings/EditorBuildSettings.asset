@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/FootballAssignment2.unity
+    guid: b144997d133247a4ea66238f03ac05ff
+  - enabled: 1
     path: Assets/Scenes/FootballAssignment.unity
     guid: e28f2927f6e95de4a94954c3e873cbc4
   - enabled: 1

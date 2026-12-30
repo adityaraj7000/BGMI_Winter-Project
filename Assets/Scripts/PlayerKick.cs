@@ -28,6 +28,9 @@ public class PlayerKick : MonoBehaviour
         set => enableLocalInput = value;
     }
 
+    // Used by spawned players: a prefab cannot reference the scene ball.
+    public void SetBall(Rigidbody target) => ball = target;
+
     private void Awake()
     {
         body = GetComponent<Rigidbody>();

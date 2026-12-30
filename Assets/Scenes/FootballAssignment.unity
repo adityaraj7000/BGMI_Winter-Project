@@ -1498,11 +1498,11 @@ GameObject:
   - component: {fileID: 739455788}
   - component: {fileID: 739455787}
   - component: {fileID: 739455786}
-  - component: {fileID: 739455785}
   - component: {fileID: 739455791}
   - component: {fileID: 739455793}
   - component: {fileID: 739455792}
   - component: {fileID: 739455794}
+  - component: {fileID: 739455795}
   m_Layer: 0
   m_Name: Player1
   m_TagString: Untagged
@@ -1526,24 +1526,6 @@ Transform:
   - {fileID: 26031564}
   m_Father: {fileID: 1243407865}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &739455785
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 739455783}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11111111aaaa4bbb8ccc000000000003, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerKick
-  ball: {fileID: 1767918398}
-  kickDistance: 1.6
-  kickForce: 6
-  kickCooldown: 0.4
-  enableLocalInput: 1
-  kickKey: 1
 --- !u!114 &739455786
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1773,6 +1755,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FootballPlayerSync
   ShowTopMostFoldoutHeaderGroup: 1
+--- !u!114 &739455795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 739455783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b2d37faf9a4b4144a70e1472cde5914, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerKick
+  ball: {fileID: 1767918398}
+  kickDistance: 1.6
+  kickForce: 6
+  kickCooldown: 0.4
+  enableLocalInput: 1
+  kickKey: 1
 --- !u!1 &777828153
 GameObject:
   m_ObjectHideFlags: 0
@@ -2975,11 +2975,11 @@ GameObject:
   - component: {fileID: 1218708479}
   - component: {fileID: 1218708478}
   - component: {fileID: 1218708477}
-  - component: {fileID: 1218708476}
   - component: {fileID: 1218708482}
   - component: {fileID: 1218708484}
   - component: {fileID: 1218708483}
   - component: {fileID: 1218708485}
+  - component: {fileID: 1218708486}
   m_Layer: 0
   m_Name: Player2
   m_TagString: Untagged
@@ -3003,24 +3003,6 @@ Transform:
   - {fileID: 61395924}
   m_Father: {fileID: 1243407865}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1218708476
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1218708474}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11111111aaaa4bbb8ccc000000000003, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerKick
-  ball: {fileID: 1767918398}
-  kickDistance: 1.6
-  kickForce: 6
-  kickCooldown: 0.4
-  enableLocalInput: 1
-  kickKey: 56
 --- !u!114 &1218708477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3250,6 +3232,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FootballPlayerSync
   ShowTopMostFoldoutHeaderGroup: 1
+--- !u!114 &1218708486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1218708474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b2d37faf9a4b4144a70e1472cde5914, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerKick
+  ball: {fileID: 1767918398}
+  kickDistance: 1.6
+  kickForce: 6
+  kickCooldown: 0.4
+  enableLocalInput: 1
+  kickKey: 56
 --- !u!1 &1243407864
 GameObject:
   m_ObjectHideFlags: 0
